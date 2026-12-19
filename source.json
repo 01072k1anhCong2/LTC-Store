@@ -7,6 +7,16 @@
       "bundleIdentifier": "com.congv.jpailtc",
       "versions": [
         {
+          "version": "4.0",
+          "buildVersion": "29",
+          "date": "2026-12-19T18:29:04Z",
+          "localizedDescription": "Thêm Trò chuyện nhóm trong mục tài khoản. Chọn thành viên để nhắc tên, nhấn giữ tin nhắn để trả lời hoặc sao chép. Hỗ trợ ghim tin nhắn và nhận tin nhóm theo thời gian thực.",
+          "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.0-29/LTC-LANG-4.0-29.ipa",
+          "size": 1086882,
+          "minOSVersion": "16.0",
+          "sha256": "ec6e62ccb72064106d1944ccb5881bef006b5a4ceb7cb34a96b1738ecda67437"
+        },
+        {
           "version": "3.9",
           "buildVersion": "28",
           "date": "2026-12-19T17:33:46Z",
@@ -46,11 +56,11 @@
         "https://01072k1anhcong2.github.io/LTC-Store/demo1.png"
       ],
       "tintColor": "2354CD",
-      "version": "3.9",
-      "versionDate": "2026-12-19T17:33:46Z",
-      "versionDescription": "LTC LANG tự kiểm tra phiên bản mới khi mở ứng dụng. Nhấn Cập nhật để mở BariStore trong a-Shell mini hoặc a-Shell. Bạn cũng có thể kiểm tra thủ công trong Cài đặt → Cập nhật ứng dụng.",
-      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v3.9-28/LTC-LANG-3.9-28.ipa",
-      "size": 1038487,
+      "version": "4.0",
+      "versionDate": "2026-12-19T18:29:04Z",
+      "versionDescription": "Thêm Trò chuyện nhóm trong mục tài khoản. Chọn thành viên để nhắc tên, nhấn giữ tin nhắn để trả lời hoặc sao chép. Hỗ trợ ghim tin nhắn và nhận tin nhóm theo thời gian thực.",
+      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.0-29/LTC-LANG-4.0-29.ipa",
+      "size": 1086882,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
