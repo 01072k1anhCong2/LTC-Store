@@ -7,6 +7,16 @@
       "bundleIdentifier": "com.congv.jpailtc",
       "versions": [
         {
+          "version": "4.2",
+          "buildVersion": "31",
+          "date": "2026-12-19T19:19:07Z",
+          "localizedDescription": "Gõ ký hiệu a còng ngay trong câu để nhắc nhiều thành viên nhóm và gửi thông báo cho từng người. Quản trị viên có thể đăng nhập ứng dụng bằng QR một lần. Mã này không cấp quyền truy cập trang quản trị.",
+          "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.2-31/LTC-LANG-4.2-31.ipa",
+          "size": 1113012,
+          "minOSVersion": "16.0",
+          "sha256": "fb64141296d7feb46d4a90966b5efb4bbba5a387f60740980da373019a030d7b"
+        },
+        {
           "version": "4.1",
           "buildVersion": "30",
           "date": "2026-12-19T19:01:34Z",
@@ -66,11 +76,11 @@
         "https://01072k1anhcong2.github.io/LTC-Store/demo1.png"
       ],
       "tintColor": "2354CD",
-      "version": "4.1",
-      "versionDate": "2026-12-19T19:01:34Z",
-      "versionDescription": "Chọn nhiều thành viên để nhắc tên trong cùng một tin nhắn nhóm. Mỗi người được nhắc nhận thông báo riêng và có thể mở nhóm từ thông báo.",
-      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.1-30/LTC-LANG-4.1-30.ipa",
-      "size": 1115797,
+      "version": "4.2",
+      "versionDate": "2026-12-19T19:19:07Z",
+      "versionDescription": "Gõ ký hiệu a còng ngay trong câu để nhắc nhiều thành viên nhóm và gửi thông báo cho từng người. Quản trị viên có thể đăng nhập ứng dụng bằng QR một lần. Mã này không cấp quyền truy cập trang quản trị.",
+      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.2-31/LTC-LANG-4.2-31.ipa",
+      "size": 1113012,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
