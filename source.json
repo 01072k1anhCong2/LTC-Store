@@ -7,6 +7,16 @@
       "bundleIdentifier": "com.congv.jpailtc",
       "versions": [
         {
+          "version": "3.9",
+          "buildVersion": "28",
+          "date": "2026-12-19T17:33:46Z",
+          "localizedDescription": "LTC LANG tự kiểm tra phiên bản mới khi mở ứng dụng. Nhấn Cập nhật để mở BariStore trong a-Shell mini hoặc a-Shell. Bạn cũng có thể kiểm tra thủ công trong Cài đặt → Cập nhật ứng dụng.",
+          "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v3.9-28/LTC-LANG-3.9-28.ipa",
+          "size": 1038487,
+          "minOSVersion": "16.0",
+          "sha256": "36c3274462e2d395a739d86d781c471a486e2757f61221cdb1092ce8b5aff56a"
+        },
+        {
           "version": "3.8",
           "buildVersion": "27",
           "date": "2026-12-19T16:35:07Z",
@@ -36,11 +46,11 @@
         "https://01072k1anhcong2.github.io/LTC-Store/demo1.png"
       ],
       "tintColor": "2354CD",
-      "version": "3.8",
-      "versionDate": "2026-12-19T16:35:07Z",
-      "versionDescription": "Thêm chế độ gõ một tay trái hoặc phải trong Cài đặt và trên bàn phím. Nút Dịch ở chế độ Hiện đại chỉ dùng để dịch. Phím bên phải đổi theo ô nhập. Cải thiện gõ Telex và hạn chế chuyển bàn phím ngoài ý muốn khi đổi ô nhập.",
-      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v3.8-27/LTC-LANG-3.8-27.ipa",
-      "size": 991514,
+      "version": "3.9",
+      "versionDate": "2026-12-19T17:33:46Z",
+      "versionDescription": "LTC LANG tự kiểm tra phiên bản mới khi mở ứng dụng. Nhấn Cập nhật để mở BariStore trong a-Shell mini hoặc a-Shell. Bạn cũng có thể kiểm tra thủ công trong Cài đặt → Cập nhật ứng dụng.",
+      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v3.9-28/LTC-LANG-3.9-28.ipa",
+      "size": 1038487,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
