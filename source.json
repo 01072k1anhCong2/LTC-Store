@@ -1,0 +1,43 @@
+{
+  "name": "LTC Store",
+  "identifier": "com.congv.ltcstore",
+  "iconURL": "https://01072k1anhcong2.github.io/LTC-Store/icon.png",
+  "apps": [
+    {
+      "bundleIdentifier": "com.congv.jpailtc",
+      "versions": [
+        {
+          "version": "3.2",
+          "buildVersion": "21",
+          "date": "2026-12-19T07:32:54Z",
+          "localizedDescription": "LTC LANG 3.2 • Đăng nhập bằng mã QR một lần hoặc email, nhận thông báo từ quản trị viên. Bản phân phối LTC Store có biểu tượng LTC và bàn phím JPKeyboard.",
+          "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v3.2-21/LTC-LANG-3.2-21.ipa",
+          "size": 830608,
+          "minOSVersion": "16.0",
+          "sha256": "ff3e5b470bacd2784c32541be2e79531ae751b7c2b9ead9fba4283968517ef39"
+        }
+      ],
+      "name": "LTC LANG",
+      "developerName": "LTC",
+      "localizedDescription": "Bàn phím dịch đa ngôn ngữ và trợ lý LTC AI. Cần tài khoản được cấp và khóa Gemini riêng.",
+      "iconURL": "https://01072k1anhcong2.github.io/LTC-Store/icon.png",
+      "screenshotURLs": [
+        "https://01072k1anhcong2.github.io/LTC-Store/demo0.png",
+        "https://01072k1anhcong2.github.io/LTC-Store/demo1.png"
+      ],
+      "tintColor": "2354CD",
+      "version": "3.2",
+      "versionDate": "2026-12-19T07:32:54Z",
+      "versionDescription": "LTC LANG 3.2 • Đăng nhập bằng mã QR một lần hoặc email, nhận thông báo từ quản trị viên. Bản phân phối LTC Store có biểu tượng LTC và bàn phím JPKeyboard.",
+      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v3.2-21/LTC-LANG-3.2-21.ipa",
+      "size": 830608,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Quét mã QR đăng nhập do quản trị viên LTC LANG cấp."
+        }
+      }
+    }
+  ],
+  "news": []
+}
