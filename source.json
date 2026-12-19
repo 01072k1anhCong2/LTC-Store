@@ -7,6 +7,16 @@
       "bundleIdentifier": "com.congv.jpailtc",
       "versions": [
         {
+          "version": "3.8",
+          "buildVersion": "27",
+          "date": "2026-12-19T16:35:07Z",
+          "localizedDescription": "Thêm chế độ gõ một tay trái hoặc phải trong Cài đặt và trên bàn phím. Nút Dịch ở chế độ Hiện đại chỉ dùng để dịch. Phím bên phải đổi theo ô nhập. Cải thiện gõ Telex và hạn chế chuyển bàn phím ngoài ý muốn khi đổi ô nhập.",
+          "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v3.8-27/LTC-LANG-3.8-27.ipa",
+          "size": 991514,
+          "minOSVersion": "16.0",
+          "sha256": "39fa424bd05039b1b52b49e36077ffb0c14cb3cc7ea4e0058e1576930a9287c5"
+        },
+        {
           "version": "3.2",
           "buildVersion": "21",
           "date": "2026-12-19T07:32:54Z",
@@ -26,11 +36,11 @@
         "https://01072k1anhcong2.github.io/LTC-Store/demo1.png"
       ],
       "tintColor": "2354CD",
-      "version": "3.2",
-      "versionDate": "2026-12-19T07:32:54Z",
-      "versionDescription": "LTC LANG 3.2 • Đăng nhập bằng mã QR một lần hoặc email, nhận thông báo từ quản trị viên. Bản phân phối LTC Store có biểu tượng LTC và bàn phím JPKeyboard.",
-      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v3.2-21/LTC-LANG-3.2-21.ipa",
-      "size": 830608,
+      "version": "3.8",
+      "versionDate": "2026-12-19T16:35:07Z",
+      "versionDescription": "Thêm chế độ gõ một tay trái hoặc phải trong Cài đặt và trên bàn phím. Nút Dịch ở chế độ Hiện đại chỉ dùng để dịch. Phím bên phải đổi theo ô nhập. Cải thiện gõ Telex và hạn chế chuyển bàn phím ngoài ý muốn khi đổi ô nhập.",
+      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v3.8-27/LTC-LANG-3.8-27.ipa",
+      "size": 991514,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
