@@ -7,6 +7,16 @@
       "bundleIdentifier": "com.congv.jpailtc",
       "versions": [
         {
+          "version": "4.1",
+          "buildVersion": "30",
+          "date": "2026-12-19T19:01:34Z",
+          "localizedDescription": "Chọn nhiều thành viên để nhắc tên trong cùng một tin nhắn nhóm. Mỗi người được nhắc nhận thông báo riêng và có thể mở nhóm từ thông báo.",
+          "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.1-30/LTC-LANG-4.1-30.ipa",
+          "size": 1115797,
+          "minOSVersion": "16.0",
+          "sha256": "8ff764d0031a31ac5e1330fe3f5638ca4f16a17a98f76164544f473428da7b04"
+        },
+        {
           "version": "4.0",
           "buildVersion": "29",
           "date": "2026-12-19T18:29:04Z",
@@ -56,11 +66,11 @@
         "https://01072k1anhcong2.github.io/LTC-Store/demo1.png"
       ],
       "tintColor": "2354CD",
-      "version": "4.0",
-      "versionDate": "2026-12-19T18:29:04Z",
-      "versionDescription": "Thêm Trò chuyện nhóm trong mục tài khoản. Chọn thành viên để nhắc tên, nhấn giữ tin nhắn để trả lời hoặc sao chép. Hỗ trợ ghim tin nhắn và nhận tin nhóm theo thời gian thực.",
-      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.0-29/LTC-LANG-4.0-29.ipa",
-      "size": 1086882,
+      "version": "4.1",
+      "versionDate": "2026-12-19T19:01:34Z",
+      "versionDescription": "Chọn nhiều thành viên để nhắc tên trong cùng một tin nhắn nhóm. Mỗi người được nhắc nhận thông báo riêng và có thể mở nhóm từ thông báo.",
+      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.1-30/LTC-LANG-4.1-30.ipa",
+      "size": 1115797,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
