@@ -7,6 +7,16 @@
       "bundleIdentifier": "com.congv.jpailtc",
       "versions": [
         {
+          "version": "4.3",
+          "buildVersion": "32",
+          "date": "2026-12-19T19:36:19Z",
+          "localizedDescription": "Nhóm chưa đọc nổi bật và xếp đầu danh sách. Tên được nhắc trong tin nhắn hiển thị đậm. Chạm trích dẫn để đến tin gốc. Tin nhóm mới gửi thông báo cho các thành viên khác, không hiển thị nội dung chat. Bật thông báo trên iPhone để nhận khi dùng hoặc mở lại app.",
+          "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.3-32/LTC-LANG-4.3-32.ipa",
+          "size": 1154731,
+          "minOSVersion": "16.0",
+          "sha256": "3430674b731913cb8f4a4bf3c3d421a6eb352c9f9c0ed179a08b00e0bfcaf877"
+        },
+        {
           "version": "4.2",
           "buildVersion": "31",
           "date": "2026-12-19T19:19:07Z",
@@ -76,11 +86,11 @@
         "https://01072k1anhcong2.github.io/LTC-Store/demo1.png"
       ],
       "tintColor": "2354CD",
-      "version": "4.2",
-      "versionDate": "2026-12-19T19:19:07Z",
-      "versionDescription": "Gõ ký hiệu a còng ngay trong câu để nhắc nhiều thành viên nhóm và gửi thông báo cho từng người. Quản trị viên có thể đăng nhập ứng dụng bằng QR một lần. Mã này không cấp quyền truy cập trang quản trị.",
-      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.2-31/LTC-LANG-4.2-31.ipa",
-      "size": 1113012,
+      "version": "4.3",
+      "versionDate": "2026-12-19T19:36:19Z",
+      "versionDescription": "Nhóm chưa đọc nổi bật và xếp đầu danh sách. Tên được nhắc trong tin nhắn hiển thị đậm. Chạm trích dẫn để đến tin gốc. Tin nhóm mới gửi thông báo cho các thành viên khác, không hiển thị nội dung chat. Bật thông báo trên iPhone để nhận khi dùng hoặc mở lại app.",
+      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.3-32/LTC-LANG-4.3-32.ipa",
+      "size": 1154731,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
