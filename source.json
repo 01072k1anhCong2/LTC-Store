@@ -7,6 +7,16 @@
       "bundleIdentifier": "com.congv.jpailtc",
       "versions": [
         {
+          "version": "4.4",
+          "buildVersion": "33",
+          "date": "2026-12-20T08:54:24Z",
+          "localizedDescription": "Gửi yêu cầu đăng ký bằng email ngay tại màn hình đăng nhập. Hiển thị số tin chưa đọc bên cạnh Chat với nhà phát triển.",
+          "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.4-33/LTC-LANG-4.4-33.ipa",
+          "size": 1166403,
+          "minOSVersion": "16.0",
+          "sha256": "d74caedb7777c55319a14b1731d6f489cfa7f1ec3d86413913116e24f23d55e8"
+        },
+        {
           "version": "4.3",
           "buildVersion": "32",
           "date": "2026-12-19T19:36:19Z",
@@ -86,11 +96,11 @@
         "https://01072k1anhcong2.github.io/LTC-Store/demo1.png"
       ],
       "tintColor": "2354CD",
-      "version": "4.3",
-      "versionDate": "2026-12-19T19:36:19Z",
-      "versionDescription": "Nhóm chưa đọc nổi bật và xếp đầu danh sách. Tên được nhắc trong tin nhắn hiển thị đậm. Chạm trích dẫn để đến tin gốc. Tin nhóm mới gửi thông báo cho các thành viên khác, không hiển thị nội dung chat. Bật thông báo trên iPhone để nhận khi dùng hoặc mở lại app.",
-      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.3-32/LTC-LANG-4.3-32.ipa",
-      "size": 1154731,
+      "version": "4.4",
+      "versionDate": "2026-12-20T08:54:24Z",
+      "versionDescription": "Gửi yêu cầu đăng ký bằng email ngay tại màn hình đăng nhập. Hiển thị số tin chưa đọc bên cạnh Chat với nhà phát triển.",
+      "downloadURL": "https://github.com/01072k1anhCong2/LTC-Store/releases/download/v4.4-33/LTC-LANG-4.4-33.ipa",
+      "size": 1166403,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
